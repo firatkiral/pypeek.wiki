@@ -1,1 +1,1 @@
-test
+If you have any questions or concerns about Peek app, please contact at firatkiral at gmail dot com
