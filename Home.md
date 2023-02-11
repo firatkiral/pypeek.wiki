@@ -18,7 +18,7 @@ Cross platform screen recorder  with an easy to use interface and annotation fea
 
 - Record your screen as gif or mp4
 - Capture a screenshot as jpg
-- Record a selected area of the screen
+- Record a selected area or the whole screen
 - Annotation features like drawing, text, arrows, and highlights
 - Delay recording start with a countdown
 - Limit recording to a fixed time
