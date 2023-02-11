@@ -1,7 +1,3 @@
-### Cross platform Python port of [Peek](https://github.com/phw/peek)
-
-<br/>
-
 # Peek - Screen Recorder and Screenshot with Annotation
 
 Cross platform screen recorder  with an easy to use interface and annotation features.
