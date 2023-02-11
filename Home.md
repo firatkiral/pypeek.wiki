@@ -3,11 +3,9 @@
 Cross platform screen recorder with an easy to use interface and annotation features written in Python and PySide6.
 
 <br/>
-<br/>
 
 ![Peek recording itself](https://raw.githubusercontent.com/firatkiral/pypeek/main/data/peek-recording-itself.gif)
 
-<br/>
 <br/>
 
 ## Features
@@ -21,7 +19,6 @@ Cross platform screen recorder with an easy to use interface and annotation feat
 
 
 <br/>
-<br/>
 
 ## Download The App:
 
@@ -29,7 +26,6 @@ Cross platform screen recorder with an easy to use interface and annotation feat
 
 [Microsoft Store](https://apps.microsoft.com/store/detail/XP8CD3D3Q50MS2)
 
-<br/>
 <br/>
 
 
@@ -87,7 +83,6 @@ $ pip install --upgrade pypeek
 $ pip uninstall pypeek
 ```
 
-<br/>
 <br/>
 
 ## License
