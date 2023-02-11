@@ -33,10 +33,9 @@ Cross platform screen recorder with an easy to use interface and annotation feat
 <br/>
 
 
-## Install Python Module:
+## Install in Python:
 
 <br/>
-
 
 ### Requirements:
 
