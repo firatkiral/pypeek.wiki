@@ -1,6 +1,6 @@
 # Peek - Screen Recorder and Screenshot with Annotation
 
-Cross platform screen recorder  with an easy to use interface and annotation features.
+Cross platform screen recorder with an easy to use interface and annotation features written in Python and PySide6.
 
 <br/>
 <br/>
